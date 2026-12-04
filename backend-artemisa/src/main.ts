@@ -7,8 +7,8 @@ async function bootstrap() {
   const app = await NestFactory.create(AppModule);
 
   const allowedOrigins = [
-    'https://artemisa-three.vercel.app',
-    'https://artemisa-deco-hogar-ten.vercel.app/', // Asegurate de que esté el dominio real de Artemisa en Vercel
+    'https://artemisa-deco-hogar-ten.vercel.app',
+    'https://artemisa-deco-hogar.vercel.app',
     'http://localhost:5173',
   ];
 
